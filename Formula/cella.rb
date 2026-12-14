@@ -1,28 +1,23 @@
 class Cella < Formula
   desc "Dev containers reinvented"
   homepage "https://github.com/eve0415/cella"
-  version "0.10.3"
+  version "0.11.0"
   license "GPL-3.0"
 
   on_macos do
-    on_arm do
-      url "https://github.com/eve0415/cella/releases/download/v0.10.3/cella-v0.10.3-aarch64-apple-darwin.tar.gz"
-      sha256 "adcb34299ad3f8032cf4af3590c40b1eb4afdcfeffaf40a2520d0086103d2594"
-    end
-    on_intel do
-      url "https://github.com/eve0415/cella/releases/download/v0.10.3/cella-v0.10.3-x86_64-apple-darwin.tar.gz"
-      sha256 "b61cb31a11d008513ffbc79c17b1e43a77171feef93563677a173e6c6799584e"
-    end
+    depends_on arch: :arm64
+    url "https://github.com/eve0415/cella/releases/download/v0.11.0/cella-v0.11.0-aarch64-apple-darwin.tar.gz"
+    sha256 "04e238299cff5ec715ef8d903910cf568aae0a7b5a42e8e328336a148c91bcdb"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/eve0415/cella/releases/download/v0.10.3/cella-v0.10.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b22890398139b773b950fe698abcb800b45536f31ddf423bd9661aacdc87e3a5"
+      url "https://github.com/eve0415/cella/releases/download/v0.11.0/cella-v0.11.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1a58fcd073526850f6e8f2c8701f444dfeb8f9c7f91ee8f2569a0cabeb997f75"
     end
     on_intel do
-      url "https://github.com/eve0415/cella/releases/download/v0.10.3/cella-v0.10.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ec008e1c54db37af599491ab149859914c626e67883f9d0c5c079aff846bafd8"
+      url "https://github.com/eve0415/cella/releases/download/v0.11.0/cella-v0.11.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "bf29c8c01e617a84f7997ea38accb2ccdcd4f1dd473a0ae64f0040d74e90b89d"
     end
   end
 
